@@ -1,0 +1,49 @@
+{
+  "name": "mcp-reddit-claude-server",
+  "version": "1.0.0",
+  "description": "A Reddit MCP server for accessing popular subreddits and posts using Reddit's public API",
+  "main": "build/index.js",
+  "type": "module",
+  "bin": {
+    "mcp-reddit-claude": "./build/index.js"
+  },
+  "files": [
+    "build/",
+    "README.md"
+  ],
+  "scripts": {
+    "build": "tsc && chmod 755 build/index.js",
+    "watch": "tsc --watch",
+    "inspector": "npx @modelcontextprotocol/inspector build/index.js",
+    "prepublishOnly": "npm run build"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "reddit",
+    "social-media",
+    "typescript",
+    "server"
+  ],
+  "author": "Your Name <your.email@example.com>",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/yourusername/mcp-reddit-server.git"
+  },
+  "homepage": "https://github.com/yourusername/mcp-reddit-server#readme",
+  "bugs": {
+    "url": "https://github.com/yourusername/mcp-reddit-server/issues"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.17.4",
+    "zod": "^3.22.4"
+  },
+  "devDependencies": {
+    "@types/node": "^20.11.24",
+    "typescript": "^5.3.3"
+  }
+}
